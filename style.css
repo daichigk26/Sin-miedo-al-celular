@@ -1,0 +1,168 @@
+/* CONFIGURACIÓN PRO: COLORES Y ESTILOS */
+:root {
+    --cafe-oscuro: #5D4037;
+    --ocre: #8D6E63;
+    --wa-green: #25D366;
+    --wa-dark: #128C7E;
+    --blue-main: #3b82f6;
+    --white: #FFFFFF;
+    --shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #EFEDE9;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* HEADER INSTITUCIONAL */
+header {
+    background-color: var(--cafe-oscuro);
+    color: white;
+    padding: 15px 20px;
+    border-bottom: 5px solid var(--ocre);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sub-logo { font-size: 10px; font-weight: bold; letter-spacing: 2px; display: block; color: #D7CCC8; }
+h1 { margin: 5px 0 0; font-size: 19px; }
+
+.nav-home-btn {
+    background-color: #FFCA28; border: none; padding: 10px 15px;
+    border-radius: 12px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #C49000;
+}
+.nav-home-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #C49000; }
+
+/* CONTENEDOR DE VISTAS */
+main { max-width: 650px; margin: 30px auto; padding: 0 20px; }
+.vista { display: none; animation: slideIn 0.4s ease-out; }
+.vista.active { display: block; }
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* TARJETAS DE DIAPOSITIVA */
+.slide-card {
+    background-color: var(--white); border-radius: 20px; padding: 40px 20px 30px;
+    text-align: center; position: relative; box-shadow: var(--shadow);
+}
+
+/* ESTILOS DE BORDES Y ETIQUETAS */
+.border-blue { border-top: 6px solid var(--blue-main); }
+.border-wa { border-top: 6px solid var(--wa-green); }
+
+.pill-title {
+    display: inline-block; padding: 8px 25px; border-radius: 25px; font-weight: bold;
+    font-size: 16px; margin-top: -65px; margin-bottom: 20px; background: white;
+}
+.pill-title.blue { border: 2px solid var(--blue-main); color: var(--blue-main); }
+.pill-title.green { border: 2px solid var(--wa-green); color: var(--wa-green); }
+
+/* NUEVO DISEÑO: LISTAS PASO A PASO (COMO EN LAS IMÁGENES) */
+.instructions-wrapper {
+    border-radius: 15px; padding: 25px 20px; text-align: left; margin: 10px 0 25px;
+}
+.wrapper-blue { background-color: #F0F7FF; }
+.wrapper-green { background-color: #F0FDF4; }
+
+.section-title { margin: 0 0 10px 0; color: #333; font-size: 18px; display: flex; align-items: center; gap: 8px; }
+.section-desc { margin: 0 0 20px 0; font-size: 15px; color: #555; }
+
+.instruction-item {
+    background: white; border-radius: 12px; padding: 15px; margin-bottom: 12px;
+    display: flex; gap: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); align-items: flex-start;
+}
+
+.inst-num {
+    width: 30px; height: 30px; color: white; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;
+}
+.inst-num.blue { background-color: var(--blue-main); }
+.inst-num.green { background-color: var(--wa-green); }
+
+.inst-text h4 { margin: 0 0 6px 0; font-size: 15px; color: #222; }
+.inst-text p { margin: 0; font-size: 14px; color: #666; line-height: 1.4; }
+
+
+/* LOGO WHATSAPP CSS PRO */
+.wa-logo-css {
+    width: 34px; height: 34px; background-color: white; border-radius: 50%; position: relative;
+}
+.wa-logo-css::before {
+    content: '📞'; font-size: 18px; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+}
+
+/* BIENVENIDA ELEMENTOS */
+.main-divider { display: flex; align-items: center; justify-content: center; gap: 15px; margin: 25px 0; }
+.l-line { height: 3px; width: 50px; background-color: var(--wa-green); border-radius: 2px; }
+.icon-center { font-size: 28px; }
+
+.menu-grid-vertical { display: flex; flex-direction: column; gap: 18px; margin-top: 30px; }
+.menu-item-btn {
+    display: flex; align-items: center; padding: 22px; border-radius: 22px;
+    border: none; cursor: pointer; text-align: left; transition: 0.2s;
+}
+.item-tel { background-color: #EFF6FF; border: 2px solid #BFDBFE; }
+.item-wa { background-color: #F0FDF4; border: 2px solid #BBF7D0; }
+
+.icon-box {
+    width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; font-size: 30px; margin-right: 20px; background-color: var(--blue-main); color: white; box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.wa-green-bg { background-color: var(--wa-green) !important; }
+
+.text-box strong { display: block; font-size: 19px; color: #1E3A8A; margin-bottom: 4px; }
+.item-wa strong { color: #166534; }
+.text-box span { font-size: 15px; color: #666; }
+
+/* TECLADO MOCKUP DARK (MANTENIDO) */
+.dark-phone-mockup { background-color: #121212; border-radius: 25px; padding: 20px; margin-top: 20px; }
+.number-display { color: white; font-size: 30px; height: 40px; margin-bottom: 15px; letter-spacing: 3px; border-bottom: 1px solid #333; text-align: center;}
+.dial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.dial-grid button { height: 55px; border-radius: 12px; border: none; background-color: #2C2C2C; color: white; font-size: 22px; font-weight: bold; }
+.call-key { background-color: var(--wa-green) !important; }
+.clear-key { background-color: #444 !important; font-size: 18px !important; }
+
+/* WHATSAPP CHAT (MANTENIDO) */
+.wa-chat-visual { background-color: #E5DDD5; padding: 20px; border-radius: 20px; margin-top: 20px; }
+.chat-bubble { padding: 10px 15px; border-radius: 15px; font-size: 14px; margin-bottom: 12px; max-width: 80%; box-shadow: 0 1px 2px rgba(0,0,0,0.1); }
+.chat-bubble.left { background-color: white; border-bottom-left-radius: 2px; margin-right: auto; text-align: left; }
+.chat-bubble.right { background-color: #DCF8C6; border-bottom-right-radius: 2px; margin-left: auto; text-align: left; }
+.wa-input-fake { background-color: white; border-radius: 25px; padding: 8px 15px; display: flex; justify-content: space-between; align-items: center; color: #999; }
+.wa-send-circle { width: 30px; height: 30px; background-color: var(--wa-dark); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; font-size: 12px;}
+
+/* BOTONES NAVEGACIÓN */
+.nav-buttons { display: flex; gap: 15px; margin-top: 20px; justify-content: center;}
+.back-btn, .next-btn { border: none; padding: 15px 25px; border-radius: 12px; font-weight: bold; font-size: 16px; cursor: pointer; }
+.back-btn { background-color: #E0E0E0; color: #555; }
+.wa-danger { background-color: #FFCDD2; color: #C62828; }
+.btn-blue { background-color: var(--blue-main); color: white; box-shadow: 0 4px 0 #1E3A8A; }
+.wa-bg { background-color: var(--wa-green); color: white; box-shadow: 0 4px 0 #166534; }
+
+/* ANIMACIONES EXTRAS */
+.call-action-grid { display: flex; gap: 20px; justify-content: center; }
+.action-card { text-align: center; }
+.green-pulse { background-color: var(--wa-green); animation: pulso 1.5s infinite; }
+.red-static { background-color: #EF5350; }
+.circle-btn { width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 30px; margin: 0 auto 10px; }
+
+@keyframes pulso {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}

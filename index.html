@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Manual Digital - Instituto Tapachula A.C.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="header-text">
+                <span class="sub-logo">INSTITUTO TAPACHULA A. C.</span>
+                <h1>Manual: Sin Miedo al Celular</h1>
+            </div>
+            <button class="nav-home-btn" onclick="irA('inicio')">🏠 INICIO</button>
+        </div>
+    </header>
+
+    <main id="app">
+
+        <section id="inicio" class="vista active">
+            <div class="slide-card welcome-theme">
+                <h2>¡Bienvenidos!</h2>
+                <p class="intro-p">Aquí aprenderemos a usar nuestro celular paso a paso, con calma y sin prisas.</p>
+                
+                <div class="main-divider">
+                    <div class="l-line"></div>
+                    <span class="icon-center">📱</span>
+                    <div class="l-line"></div>
+                </div>
+
+                <p class="selection-text">¿Qué le gustaría aprender hoy?<br>Toque una de las opciones:</p>
+                
+                <div class="menu-grid-vertical">
+                    <button class="menu-item-btn item-tel" onclick="irA('tel-paso-1')">
+                        <div class="icon-box tel-blue">📞</div>
+                        <div class="text-box">
+                            <strong>Llamadas Telefónicas</strong>
+                            <span>Aprenda a llamar y contestar</span>
+                        </div>
+                    </button>
+
+                    <button class="menu-item-btn item-wa" onclick="irA('wa-paso-1')">
+                        <div class="icon-box wa-green-bg">
+                            <div class="wa-logo-css"></div>
+                        </div>
+                        <div class="text-box">
+                            <strong>WhatsApp</strong>
+                            <span>Mensajes, fotos y videollamadas</span>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="footer-note">
+                    <p>"Nunca es tarde para aprender algo nuevo" 💪</p>
+                    <small>Hecho con ❤️ para Tapachula, Chiapas</small>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="tel-paso-1" class="vista">
+            <div class="slide-card border-blue">
+                <div class="pill-title blue">📞 Llamadas Telefónicas</div>
+                
+                <div class="instructions-wrapper wrapper-blue">
+                    <h3 class="section-title">📞 ¿Cómo hacer una llamada?</h3>
+                    <p class="section-desc">Hacer una llamada es muy fácil. Siga estos 3 pasos sencillos:</p>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num blue">1</div>
+                        <div class="inst-text">
+                            <h4>👆 Busque el ícono del teléfono</h4>
+                            <p>En su pantalla principal, busque el dibujo de un teléfono verde o azul. Tóquelo con su dedo.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num blue">2</div>
+                        <div class="inst-text">
+                            <h4>🔢 Marque el número</h4>
+                            <p>Aparecerá un teclado con números grandes. Toque cada número del teléfono que quiere llamar.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num blue">3</div>
+                        <div class="inst-text">
+                            <h4>🟢 Presione el botón verde</h4>
+                            <p>Cuando termine de escribir, busque el botón verde con el teléfono y tóquelo. ¡Listo!</p>
+                        </div>
+                    </div>
+
+                    <div class="dark-phone-mockup">
+                        <div id="dial-screen" class="number-display">_</div>
+                        <div class="dial-grid">
+                            <button onclick="pressKey('1')">1</button><button onclick="pressKey('2')">2</button><button onclick="pressKey('3')">3</button>
+                            <button onclick="pressKey('4')">4</button><button onclick="pressKey('5')">5</button><button onclick="pressKey('6')">6</button>
+                            <button onclick="pressKey('7')">7</button><button onclick="pressKey('8')">8</button><button onclick="pressKey('9')">9</button>
+                            <button class="clear-key" onclick="clearDial()">C</button><button onclick="pressKey('0')">0</button>
+                            <button class="call-key" onclick="makeFakeCall()">📞</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="back-btn" onclick="irA('inicio')">&lt; Atrás</button>
+                    <button class="next-btn btn-blue" onclick="irA('tel-paso-2')">Siguiente &gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="tel-paso-2" class="vista">
+            <div class="slide-card border-blue">
+                <div class="pill-title blue">📞 Llamadas Telefónicas</div>
+                
+                <div class="instructions-wrapper wrapper-blue">
+                    <h3 class="section-title">📞 ¿Cómo contestar una llamada?</h3>
+                    <p class="section-desc">Cuando alguien le llama, su teléfono sonará y vibrará. Siga estos pasos:</p>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num blue">1</div>
+                        <div class="inst-text">
+                            <h4>🔔 El teléfono avisará</h4>
+                            <p>Escuchará un sonido (el timbre) y verá en la pantalla quién le está llamando.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num blue">2</div>
+                        <div class="inst-text">
+                            <h4>✅ Para CONTESTAR</h4>
+                            <p>Busque el botón VERDE con el teléfono. Puede tocarlo o deslizar su dedo hacia la derecha sobre él.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num blue">3</div>
+                        <div class="inst-text">
+                            <h4>❌ Para NO contestar</h4>
+                            <p>Si no quiere contestar, busque el botón ROJO. Tóquelo o deslícelo y la llamada terminará.</p>
+                        </div>
+                    </div>
+
+                    <div class="call-action-grid" style="margin-top: 20px;">
+                        <div class="action-card">
+                            <div class="circle-btn green-pulse">📞</div>
+                            <p><strong>CONTESTAR</strong></p>
+                        </div>
+                        <div class="action-card">
+                            <div class="circle-btn red-static">📞</div>
+                            <p><strong>RECHAZAR</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="back-btn" onclick="irA('tel-paso-1')">&lt; Atrás</button>
+                    <button class="next-btn btn-blue" onclick="irA('tel-paso-3')">Siguiente &gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="tel-paso-3" class="vista">
+            <div class="slide-card border-blue">
+                <div class="pill-title blue">📞 Llamadas Telefónicas</div>
+                
+                <div class="instructions-wrapper wrapper-blue">
+                    <h3 class="section-title">👤 ¿Cómo agregar un contacto?</h3>
+                    <p class="section-desc">Guardar los números de su familia es muy útil. Así no tendrá que recordarlos de memoria. Siga estos pasos:</p>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num blue">1</div>
+                        <div class="inst-text">
+                            <h4>👤 Abra la aplicación de Contactos</h4>
+                            <p>Busque en su pantalla un ícono que parece una persona o una libreta. También puede entrar desde la app del Teléfono.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num blue">2</div>
+                        <div class="inst-text">
+                            <h4>➕ Toque el signo de + (más)</h4>
+                            <p>Arriba o abajo de la pantalla verá un botón con el signo + para agregar un contacto nuevo. Tóquelo.</p>
+                        </div>
+                    </div>
+
+                    <div class="instruction-item">
+                        <div class="inst-num blue">3</div>
+                        <div class="inst-text">
+                            <h4>✏️ Escriba el nombre</h4>
+                            <p>Aparecerá un espacio para escribir. Primero escriba el nombre de la persona (ejemplo: María Hija).</p>
+                        </div>
+                    </div>
+
+                    <div class="instruction-item">
+                        <div class="inst-num blue">4</div>
+                        <div class="inst-text">
+                            <h4>🔢 Escriba el número de teléfono</h4>
+                            <p>Más abajo encontrará un espacio para el teléfono. Escriba el número completo con los 10 dígitos.</p>
+                        </div>
+                    </div>
+
+                    <div class="instruction-item">
+                        <div class="inst-num blue">5</div>
+                        <div class="inst-text">
+                            <h4>💾 Guarde el contacto</h4>
+                            <p>Busque arriba un botón que diga 'Guardar' o una palomita (✓). Tóquelo y ¡listo! El contacto quedará guardado.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="back-btn" onclick="irA('tel-paso-2')">&lt; Atrás</button>
+                    <button class="next-btn btn-blue" onclick="irA('inicio')">Finalizar ✅</button>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="wa-paso-1" class="vista">
+            <div class="slide-card border-wa">
+                <div class="pill-title green">💬 WhatsApp</div>
+                
+                <div class="instructions-wrapper wrapper-green">
+                    <h3 class="section-title">✉️ ¿Cómo mandar un mensaje?</h3>
+                    <p class="section-desc">Enviar un mensaje es muy sencillo. Siga estos pasos:</p>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">1</div>
+                        <div class="inst-text">
+                            <h4>🟢 Abra WhatsApp</h4>
+                            <p>Busque el ícono verde con el teléfono blanco y tóquelo.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">2</div>
+                        <div class="inst-text">
+                            <h4>👤 Escoja a quién escribir</h4>
+                            <p>Verá una lista de personas. Toque el nombre de la persona a quien quiere escribirle.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">3</div>
+                        <div class="inst-text">
+                            <h4>⌨️ Escriba su mensaje</h4>
+                            <p>Abajo verá una barrita blanca que dice 'Mensaje'. Tóquela y escriba lo que quiera decir.</p>
+                        </div>
+                    </div>
+
+                    <div class="instruction-item">
+                        <div class="inst-num green">4</div>
+                        <div class="inst-text">
+                            <h4>🚀 ¡Envíelo!</h4>
+                            <p>Cuando termine, toque la flechita verde (como un avioncito de papel) que está al lado. ¡Listo!</p>
+                        </div>
+                    </div>
+
+                    <div class="wa-chat-visual">
+                        <div class="chat-bubble left">Hola mamá, ¿cómo estás?</div>
+                        <div class="chat-bubble right">¡Muy bien hija, gracias!</div>
+                        <div class="wa-input-fake">
+                            <span>Escribir mensaje...</span>
+                            <div class="wa-send-circle">➤</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="back-btn wa-danger" onclick="irA('inicio')">&lt; Atrás</button>
+                    <button class="next-btn wa-bg" onclick="irA('wa-paso-2')">Siguiente &gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="wa-paso-2" class="vista">
+            <div class="slide-card border-wa">
+                <div class="pill-title green">💬 WhatsApp</div>
+                
+                <div class="instructions-wrapper wrapper-green">
+                    <h3 class="section-title">📷 ¿Cómo mandar una foto?</h3>
+                    <p class="section-desc">Compartir fotos con su familia es muy fácil:</p>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">1</div>
+                        <div class="inst-text">
+                            <h4>💬 Abra el chat</h4>
+                            <p>Entre a WhatsApp y toque el nombre de la persona a quien quiere enviarle la foto.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">2</div>
+                        <div class="inst-text">
+                            <h4>📎 Busque el clip o la cámara</h4>
+                            <p>Abajo, junto a donde escribe, verá un ícono de un clip o una cámara. Tóquelo.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">3</div>
+                        <div class="inst-text">
+                            <h4>🖼️ Escoja su foto</h4>
+                            <p>Le aparecerán opciones. Toque 'Galería' para elegir una foto que ya tiene, o 'Cámara' para tomar una nueva.</p>
+                        </div>
+                    </div>
+
+                    <div class="instruction-item">
+                        <div class="inst-num green">4</div>
+                        <div class="inst-text">
+                            <h4>🚀 Envíela</h4>
+                            <p>Escoja la foto tocando sobre ella, y luego toque la flechita verde para enviarla.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="back-btn wa-danger" onclick="irA('wa-paso-1')">&lt; Atrás</button>
+                    <button class="next-btn wa-bg" onclick="irA('wa-paso-3')">Siguiente &gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="wa-paso-3" class="vista">
+            <div class="slide-card border-wa">
+                <div class="pill-title green">💬 WhatsApp</div>
+                
+                <div class="instructions-wrapper wrapper-green">
+                    <h3 class="section-title">📹 ¿Cómo hacer una videollamada?</h3>
+                    <p class="section-desc">¡Ver a su familia en la pantalla mientras hablan! Siga estos pasos:</p>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">1</div>
+                        <div class="inst-text">
+                            <h4>💬 Abra el chat de la persona</h4>
+                            <p>Entre al chat de la persona con quien quiere hacer la videollamada.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">2</div>
+                        <div class="inst-text">
+                            <h4>📹 Busque el ícono de la cámara de video</h4>
+                            <p>Arriba a la derecha, verá un ícono de una cámara de video. Tóquelo.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-item">
+                        <div class="inst-num green">3</div>
+                        <div class="inst-text">
+                            <h4>😃 ¡Empiece a platicar!</h4>
+                            <p>La otra persona recibirá la llamada. Cuando conteste, podrán verse cara a cara.</p>
+                        </div>
+                    </div>
+
+                    <div class="instruction-item">
+                        <div class="inst-num green">4</div>
+                        <div class="inst-text">
+                            <h4>🔴 Para terminar</h4>
+                            <p>Cuando quiera colgar, toque el botón rojo que aparece en la pantalla.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="back-btn wa-danger" onclick="irA('wa-paso-2')">&lt; Atrás</button>
+                    <button class="next-btn wa-bg" onclick="irA('inicio')">Finalizar ✅</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
